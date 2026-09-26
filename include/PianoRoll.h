@@ -35,6 +35,7 @@
 #include "ComboBoxModel.h"
 #include "SerializingObject.h"
 #include "Note.h"
+#include "LcdSpinBox.h"
 #include "lmms_basics.h"
 #include "Song.h"
 #include "StepRecorder.h"
@@ -112,6 +113,7 @@ public:
 		Erase,
 		Select,
 		Detuning,
+		DetuningShift,
 		Knife
 	};
 
@@ -361,6 +363,8 @@ private:
 	ComboBoxModel m_chordModel;
 	ComboBoxModel m_snapModel;
 
+	IntModel m_detuningShiftModel;
+
 	static const std::vector<float> m_zoomLevels;
 	static const std::vector<float> m_zoomYLevels;
 
@@ -570,6 +574,7 @@ private:
 
 	PianoRoll* m_editor;
 
+	LcdSpinBox *m_shiftSpinBox;
 	QToolButton* m_fileToolsButton;
 	ComboBox * m_zoomingComboBox;
 	ComboBox * m_zoomingYComboBox;
