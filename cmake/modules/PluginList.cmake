@@ -40,6 +40,7 @@ SET(LMMS_PLUGIN_LIST
 	Flanger
 	GranularPitchShifter
 	HydrogenImport
+	HyperPipe
 	LadspaBrowser
 	LadspaEffect
 	LOMM
